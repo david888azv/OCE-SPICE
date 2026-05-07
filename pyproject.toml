@@ -31,6 +31,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/david888azv/OCE-SPICE"
+"Zenodo archive" = "https://doi.org/10.5281/zenodo.20068240"
 "Manuscript" = "https://doi.org/(JPCL DOI placeholder)"
 
 [tool.setuptools.packages.find]
