@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oce-spice"
+version = "1.0.0"
+description = "Orbital Cluster Expansion benchmarked on the SPICE 2.0 biomolecular dataset"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "D. L. Azevedo", email = "david888azv@unb.br"}]
+keywords = ["machine-learning", "interatomic-potentials", "DFT", "SPICE", "cluster-expansion", "biomolecular"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Scientific/Engineering :: Chemistry",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+  "ase==3.22.1",
+  "scikit-learn==1.4",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "h5py>=3.10",
+  "matplotlib>=3.8",
+  "rdkit>=2024.03",
+]
+
+[project.urls]
+Homepage = "https://github.com/david888azv/OCE-SPICE"
+"Manuscript" = "https://doi.org/(JPCL DOI placeholder)"
+
+[tool.setuptools.packages.find]
+include = ["oce*", "oce_spice*"]

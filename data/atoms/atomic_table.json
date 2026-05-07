@@ -1,0 +1,212 @@
+{
+  "H": {
+    "element": "H",
+    "total_energy_Eh": -0.393482763936,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -10.7072,
+        "occupation": 1.0
+      }
+    ]
+  },
+  "C": {
+    "element": "C",
+    "total_energy_Eh": -1.793296371365,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -18.8254,
+        "occupation": 2.0
+      },
+      {
+        "label": "p",
+        "epsilon_eV": -12.8772,
+        "occupation": 2.0000999999999998
+      }
+    ]
+  },
+  "N": {
+    "element": "N",
+    "total_energy_Eh": -2.605824161279,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -16.6167,
+        "occupation": 2.0
+      },
+      {
+        "label": "p",
+        "epsilon_eV": -12.672000000000002,
+        "occupation": 3.0
+      }
+    ]
+  },
+  "O": {
+    "element": "O",
+    "total_energy_Eh": -3.767606950376,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -20.23,
+        "occupation": 2.0
+      },
+      {
+        "label": "p",
+        "epsilon_eV": -15.5032,
+        "occupation": 3.9999
+      }
+    ]
+  },
+  "F": {
+    "element": "F",
+    "total_energy_Eh": -4.619339964238,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -23.4582,
+        "occupation": 2.0
+      },
+      {
+        "label": "p",
+        "epsilon_eV": -15.7466,
+        "occupation": 5.0001
+      }
+    ]
+  },
+  "Cl": {
+    "element": "Cl",
+    "total_energy_Eh": -4.482525134961,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -29.2788,
+        "occupation": 2.0
+      },
+      {
+        "label": "p",
+        "epsilon_eV": -12.6738,
+        "occupation": 5.0001
+      }
+    ]
+  },
+  "S": {
+    "element": "S",
+    "total_energy_Eh": -3.146456870402,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -20.0297,
+        "occupation": 2.0
+      },
+      {
+        "label": "p",
+        "epsilon_eV": -11.377699999999999,
+        "occupation": 3.9999
+      }
+    ]
+  },
+  "P": {
+    "element": "P",
+    "total_energy_Eh": -2.374178794732,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -17.687,
+        "occupation": 2.0
+      },
+      {
+        "label": "p",
+        "epsilon_eV": -9.7686,
+        "occupation": 3.0
+      }
+    ]
+  },
+  "Br": {
+    "element": "Br",
+    "total_energy_Eh": -4.048339371234,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -23.5838,
+        "occupation": 2.0
+      },
+      {
+        "label": "p",
+        "epsilon_eV": -12.5889,
+        "occupation": 5.0001
+      }
+    ]
+  },
+  "I": {
+    "element": "I",
+    "total_energy_Eh": -3.77963026339,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -20.9494,
+        "occupation": 2.0
+      },
+      {
+        "label": "p",
+        "epsilon_eV": -12.1802,
+        "occupation": 5.0001
+      }
+    ]
+  },
+  "Li": {
+    "element": "Li",
+    "total_energy_Eh": -0.180071686575,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -4.9,
+        "occupation": 1.0
+      }
+    ]
+  },
+  "Na": {
+    "element": "Na",
+    "total_energy_Eh": -0.167096749822,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -4.5469,
+        "occupation": 1.0
+      }
+    ]
+  },
+  "K": {
+    "element": "K",
+    "total_energy_Eh": -0.165752239061,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -4.5103,
+        "occupation": 1.0
+      }
+    ]
+  },
+  "Ca": {
+    "element": "Ca",
+    "total_energy_Eh": -0.371646352489,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -5.0565,
+        "occupation": 2.0
+      }
+    ]
+  },
+  "Mg": {
+    "element": "Mg",
+    "total_energy_Eh": -0.465974663792,
+    "shells": [
+      {
+        "label": "s",
+        "epsilon_eV": -6.3399,
+        "occupation": 2.0
+      }
+    ]
+  }
+}
